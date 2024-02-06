@@ -19,14 +19,17 @@
 
 
 - Recommended to increase memory allocation to following values in above file
+```
+# Initial Java Heap Size (in MB)`
 
-`# Initial Java Heap Size (in MB)`
+wrapper.java.initmemory=4096
+```
 
-`wrapper.java.initmemory=4096 `
+```
+# Maximum Java Heap Size (in MB)` 
 
-`# Maximum Java Heap Size (in MB)` 
-
-`wrapper.java.maxmemory=8192 `
+wrapper.java.maxmemory=8192
+```
 
 
 - Locate the following file:
@@ -37,9 +40,10 @@
 
 - Enable ‘rsa_pkcs1_sha1, secp224r1’ by removing from disabled algos
 
-`jdk.tls.disabledAlgorithms=SSLv3, TLSv1, TLSv1.1, RC4, DES, MD5withRSA, \`
-`DH keySize < 1024, EC keySize < 224, 3DES_EDE_CBC, anon, NULL`
-
+```
+jdk.tls.disabledAlgorithms=SSLv3, TLSv1, TLSv1.1, RC4, DES, MD5withRSA, \
+DH keySize < 1024, EC keySize < 224, 3DES_EDE_CBC, anon, NULL
+```
 # Gateway setting configuration 
 
  ![image](uploads/6d0daeb7cd60881637561cb4e103e3df/image.png)
