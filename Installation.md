@@ -5,7 +5,7 @@
 2. Same process to upgrade ignition will recognize and do in place upgrade  
 3. Default credentials are user:Admin password:password 
 4. Required modules for app installation. 
-
+Test 
 ![image](https://github.com/Wojo-MannHummel/Nova/assets/122921481/27f7f72d-a3f7-471e-ae6e-aef63bb347df)
  
 # File Configuration
